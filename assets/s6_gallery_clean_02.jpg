@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <linearGradient id="caseSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="1000" fill="#090E1A"/>
+  
+  <!-- Hard Case Toolbox Open View -->
+  <rect x="80" y="80" width="640" height="840" rx="30" fill="url(#caseSteel)" stroke="#0052FF" stroke-width="2.5"/>
+  <rect x="110" y="110" width="580" height="780" rx="20" fill="#020617"/>
+  
+  <!-- Precision Foam Cutouts & Organized Tools -->
+  <!-- Fluke Digital Multimeter -->
+  <rect x="140" y="140" width="220" height="340" rx="24" fill="#F59E0B" stroke="#D97706" stroke-width="2"/>
+  <rect x="160" y="180" width="180" height="120" rx="10" fill="#0F172A"/>
+  <text x="180" y="240" fill="#00D4FF" font-family="sans-serif" font-weight="bold" font-size="28">220.4 V</text>
+  <text x="180" y="270" fill="#10B981" font-family="sans-serif" font-size="14">AUTO 50.0 Hz</text>
+  <circle cx="250" cy="370" r="40" fill="#1E293B"/>
+  <line x1="250" y1="340" x2="250" y2="360" stroke="#EF4444" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Manifold Gas Gauge Set -->
+  <rect x="400" y="140" width="260" height="340" rx="20" fill="#1E293B" stroke="#334155"/>
+  <circle cx="470" cy="240" r="50" fill="#0284C7" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="590" cy="240" r="50" fill="#DC2626" stroke="#F87171" stroke-width="3"/>
+  <text x="450" y="245" fill="#FFFFFF" font-family="sans-serif" font-weight="bold" font-size="14">LOW</text>
+  <text x="565" y="245" fill="#FFFFFF" font-family="sans-serif" font-weight="bold" font-size="14">HIGH</text>
+  <path d="M 470 330 L 470 420 M 590 330 L 590 420" stroke="#00D4FF" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Lower Tier Screwdrivers & Probes -->
+  <rect x="140" y="520" width="520" height="340" rx="18" fill="#0B132B" stroke="#1E293B"/>
+  <line x1="180" y1="560" x2="180" y2="820" stroke="#94A3B8" stroke-width="12" stroke-linecap="round"/>
+  <line x1="240" y1="560" x2="240" y2="820" stroke="#0052FF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="300" y1="560" x2="300" y2="820" stroke="#00D4FF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="360" y1="560" x2="360" y2="820" stroke="#E2E8F0" stroke-width="12" stroke-linecap="round"/>
+
+  <text x="440" y="650" fill="#00D4FF" font-family="sans-serif" font-weight="bold" font-size="20">VALI CHUYÊN DỤNG</text>
+  <text x="440" y="690" fill="#94A3B8" font-family="sans-serif" font-size="15">Chuẩn Đo Kiểm Kỹ Thuật</text>
+  <text x="440" y="730" fill="#38BDF8" font-family="sans-serif" font-size="14">100% Thiết Bị Cách Điện</text>
+</svg>

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primaryBg: #F8F9FA;
+  --color-surfaceCard: #FFFFFF;
+  --color-electricBlue: #0052FF;
+  --color-cyanGlow: #00D4FF;
+  --color-slateDark: #334155;
+  --color-slateMuted: #64748B;
+  --font-title: 'Syne', sans-serif;
+  --font-body: 'Be Vietnam Pro', sans-serif;
+  --radius-dashboard: 24px;
+  --radius-bento: 16px;
+}
+
+@layer base {
+  body {
+    background-color: #F8F9FA;
+    color: #334155;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-title {
+    font-family: 'Syne', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Glassmorphism Header */
+.glass-header {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+/* Card Surface & Layering */
+.luminous-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 82, 255, 0.08);
+  box-shadow: 0px 10px 40px -10px rgba(0, 0, 0, 0.04);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luminous-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 212, 255, 0.4);
+  box-shadow: 0px 15px 50px -5px rgba(0, 212, 255, 0.18), 0 0 0 1px rgba(0, 212, 255, 0.15);
+}
+
+.luminous-card-static {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 82, 255, 0.08);
+  box-shadow: 0px 10px 40px -10px rgba(0, 0, 0, 0.04);
+}
+
+/* Custom Thin Scrollbar for internal Dashboard scroll areas */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #F1F5F9;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #0052FF;
+}
+
+/* Smooth Pulse Badge */
+@keyframes techPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.15);
+  }
+}
+
+.animate-tech-pulse {
+  animation: techPulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

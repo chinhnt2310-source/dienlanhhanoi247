@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="100%" height="100%">
+  <defs>
+    <radialGradient id="mapDarkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="ledGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1000" height="600" rx="20" fill="url(#mapDarkGlow)" stroke="rgba(0, 82, 255, 0.2)" stroke-width="1.5"/>
+  
+  <!-- Stylized Tech Grid overlay -->
+  <g opacity="0.12" stroke="#00D4FF" stroke-width="0.5">
+    <line x1="100" y1="0" x2="100" y2="600"/>
+    <line x1="200" y1="0" x2="200" y2="600"/>
+    <line x1="300" y1="0" x2="300" y2="600"/>
+    <line x1="400" y1="0" x2="400" y2="600"/>
+    <line x1="500" y1="0" x2="500" y2="600"/>
+    <line x1="600" y1="0" x2="600" y2="600"/>
+    <line x1="700" y1="0" x2="700" y2="600"/>
+    <line x1="800" y1="0" x2="800" y2="600"/>
+    <line x1="900" y1="0" x2="900" y2="600"/>
+    <line x1="0" y1="100" x2="1000" y2="100"/>
+    <line x1="0" y1="200" x2="1000" y2="200"/>
+    <line x1="0" y1="300" x2="1000" y2="300"/>
+    <line x1="0" y1="400" x2="1000" y2="400"/>
+    <line x1="0" y1="500" x2="1000" y2="500"/>
+  </g>
+
+  <!-- Red River (Sông Hồng) Stylized Flow -->
+  <path d="M 300 0 C 350 150, 480 200, 520 280 C 560 360, 680 440, 750 600" fill="none" stroke="#0284C7" stroke-width="24" stroke-linecap="round" opacity="0.35"/>
+  <path d="M 300 0 C 350 150, 480 200, 520 280 C 560 360, 680 440, 750 600" fill="none" stroke="#00D4FF" stroke-width="4" stroke-dasharray="12 8" opacity="0.6"/>
+
+  <!-- District Geometries & Connection Ring Routes -->
+  <circle cx="480" cy="300" r="180" fill="none" stroke="#0052FF" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.4"/>
+  <circle cx="480" cy="300" r="260" fill="none" stroke="#00D4FF" stroke-width="1" stroke-dasharray="8 8" opacity="0.25"/>
+  
+  <!-- Inter-Hub Connection Lines -->
+  <line x1="680" y1="320" x2="590" y2="240" stroke="#00D4FF" stroke-width="2" opacity="0.7"/>
+  <line x1="590" y1="240" x2="450" y2="240" stroke="#00D4FF" stroke-width="2" opacity="0.7"/>
+  <line x1="450" y1="240" x2="360" y2="250" stroke="#00D4FF" stroke-width="2" opacity="0.7"/>
+  <line x1="450" y1="240" x2="440" y2="340" stroke="#00D4FF" stroke-width="2" opacity="0.7"/>
+  <line x1="440" y1="340" x2="380" y2="390" stroke="#00D4FF" stroke-width="2" opacity="0.7"/>
+  <line x1="440" y1="340" x2="520" y2="420" stroke="#00D4FF" stroke-width="2" opacity="0.7"/>
+
+  <!-- LED PIN 1: GIA LÂM (Primary Hub) -->
+  <g filter="url(#ledGlow)" transform="translate(740, 340)">
+    <circle cx="0" cy="0" r="22" fill="#00D4FF" opacity="0.25"/>
+    <circle cx="0" cy="0" r="10" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+    <rect x="18" y="-16" width="130" height="32" rx="6" fill="#0F172A" stroke="#00D4FF" stroke-width="1.5"/>
+    <text x="28" y="5" fill="#00D4FF" font-family="sans-serif" font-weight="bold" font-size="12">HUB GIA LÂM (TRỰC 24/7)</text>
+  </g>
+
+  <!-- LED PIN 2: LONG BIÊN (Primary Hub) -->
+  <g filter="url(#ledGlow)" transform="translate(620, 220)">
+    <circle cx="0" cy="0" r="20" fill="#0052FF" opacity="0.3"/>
+    <circle cx="0" cy="0" r="9" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="3.5" fill="#FFFFFF"/>
+    <rect x="16" y="-15" width="105" height="30" rx="6" fill="#0F172A" stroke="#0052FF" stroke-width="1.5"/>
+    <text x="24" y="5" fill="#FFFFFF" font-family="sans-serif" font-weight="bold" font-size="12">LONG BIÊN (15P)</text>
+  </g>
+
+  <!-- LED PIN 3: BA ĐÌNH / HOÀN KIẾM -->
+  <g filter="url(#ledGlow)" transform="translate(450, 230)">
+    <circle cx="0" cy="0" r="7" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+    <text x="-35" y="-14" fill="#E2E8F0" font-family="sans-serif" font-weight="bold" font-size="12">BA ĐÌNH</text>
+  </g>
+
+  <!-- LED PIN 4: CẦU GIẤY -->
+  <g filter="url(#ledGlow)" transform="translate(340, 250)">
+    <circle cx="0" cy="0" r="7" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+    <text x="-40" y="-12" fill="#E2E8F0" font-family="sans-serif" font-weight="bold" font-size="12">CẦU GIẤY</text>
+  </g>
+
+  <!-- LED PIN 5: ĐỐNG ĐA -->
+  <g filter="url(#ledGlow)" transform="translate(430, 310)">
+    <circle cx="0" cy="0" r="7" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+    <text x="12" y="4" fill="#E2E8F0" font-family="sans-serif" font-weight="bold" font-size="12">ĐỐNG ĐA</text>
+  </g>
+
+  <!-- LED PIN 6: THANH XUÂN -->
+  <g filter="url(#ledGlow)" transform="translate(370, 380)">
+    <circle cx="0" cy="0" r="7" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+    <text x="-50" y="20" fill="#E2E8F0" font-family="sans-serif" font-weight="bold" font-size="12">THANH XUÂN</text>
+  </g>
+
+  <!-- LED PIN 7: HOÀNG MAI -->
+  <g filter="url(#ledGlow)" transform="translate(530, 420)">
+    <circle cx="0" cy="0" r="7" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+    <text x="14" y="5" fill="#E2E8F0" font-family="sans-serif" font-weight="bold" font-size="12">HOÀNG MAI</text>
+  </g>
+
+  <!-- LED PIN 8: NAM TỪ LIÊM & BẮC TỪ LIÊM -->
+  <g filter="url(#ledGlow)" transform="translate(230, 270)">
+    <circle cx="0" cy="0" r="7" fill="#00D4FF"/>
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+    <text x="-65" y="-12" fill="#E2E8F0" font-family="sans-serif" font-weight="bold" font-size="12">TỪ LIÊM</text>
+  </g>
+
+  <!-- Bottom Legend -->
+  <g transform="translate(40, 530)">
+    <circle cx="10" cy="10" r="6" fill="#00D4FF"/>
+    <text x="25" y="14" fill="#E2E8F0" font-family="sans-serif" font-size="12">Trạm Kỹ Thuật Trực 24/7 (Đến trong 15-30 phút)</text>
+    <line x1="330" y1="10" x2="370" y2="10" stroke="#00D4FF" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="380" y="14" fill="#94A3B8" font-family="sans-serif" font-size="12">Tuyến Cơ Động Phản Ứng Nhanh Toàn Hà Nội</text>
+  </g>
+</svg>

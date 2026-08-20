@@ -1,0 +1,420 @@
+{
+  "brand": {
+    "name": "ĐIỆN LẠNH HÀ NỘI 24/7",
+    "shortName": "HN247",
+    "tagline": "Dịch vụ Sửa chữa & Bảo dưỡng Điện Lạnh & Điện Gia Dụng",
+    "hotlines": ["0333429306", "0968904290"],
+    "zalo": "0333429306",
+    "responseTime": "15-30 phút",
+    "workingHours": "24/7 các ngày trong tuần (kể cả CN & ngày lễ)",
+    "warrantyCommitment": "3-12 tháng"
+  },
+  "navigation": [
+    { "id": "slide-1", "label": "Tổng quan", "slideIndex": 0 },
+    { "id": "slide-2", "label": "Dịch vụ", "slideIndex": 1 },
+    { "id": "slide-3", "label": "Bảng giá", "slideIndex": 2 },
+    { "id": "slide-4", "label": "Hạng mục", "slideIndex": 3 },
+    { "id": "slide-5", "label": "Quy trình", "slideIndex": 4 },
+    { "id": "slide-6", "label": "Thực tế & Khu vực", "slideIndex": 5 }
+  ],
+  "slides": {
+    "slide1": {
+      "id": "hero",
+      "slideNumber": "01",
+      "layoutType": "Hero Layout",
+      "primaryTitle": "DỊCH VỤ SỬA CHỮA VÀ BẢO DƯỠNG ĐIỆN LẠNH VÀ ĐIỆN GIA DỤNG HÀ NỘI 24/7",
+      "secondaryTitle": "Thông tin dịch vụ & Liên hệ nhanh",
+      "bodyContent": "",
+      "bgImage": "./assets/s1_hero_cinematic_01.jpg",
+      "highlights": [
+        {
+          "icon": "Clock",
+          "title": "Đến sau 15-30 phút",
+          "desc": "Thợ trực tại Gia Lâm và các quận nội thành Hà Nội"
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Kiểm tra miễn phí",
+          "desc": "Báo đúng bệnh, báo giá chuẩn trước khi làm"
+        },
+        {
+          "icon": "Award",
+          "title": "Bảo hành dài hạn",
+          "desc": "Cam kết bảo hành 3-12 tháng chính hãng"
+        },
+        {
+          "icon": "PhoneCall",
+          "title": "Hotline 24/7",
+          "desc": "0333429306 hoặc 0968904290"
+        },
+        {
+          "icon": "MessageSquare",
+          "title": "Tư vấn Zalo",
+          "desc": "0333429306 (Hỗ trợ tức thì)"
+        },
+        {
+          "icon": "Calendar",
+          "title": "Thời gian làm việc",
+          "desc": "24/7 các ngày trong tuần (kể cả CN & ngày lễ)"
+        }
+      ]
+    },
+    "slide2": {
+      "id": "services",
+      "slideNumber": "02",
+      "layoutType": "Bento Grid",
+      "primaryTitle": "Danh mục dịch vụ sửa chữa và bảo dưỡng",
+      "secondaryTitle": "Chi tiết các nhóm thiết bị phục vụ",
+      "categories": [
+        {
+          "id": "ac",
+          "title": "SỬA CHỮA & BẢO DƯỠNG ĐIỀU HÒA",
+          "subtitle": "Điều hòa treo tường, Âm trần, Inverter",
+          "image": "./assets/regenerated_image_1786866796497.jpg",
+          "bentoSpan": "col-span-12 lg:col-span-8",
+          "badge": "Phổ Biến Nhất",
+          "bullets": [
+            "Nạp gas điều hòa R22, R32, R410A chính hãng",
+            "Bảo dưỡng, vệ sinh xịt rửa sạch sẽ 100%",
+            "Khắc phục: Không mát, chảy nước, mất nguồn",
+            "Sửa bo mạch, thay cục nóng, block máy lạnh"
+          ]
+        },
+        {
+          "id": "washer",
+          "title": "SỬA MÁY GIẶT & VỆ SINH LỒNG",
+          "subtitle": "Máy giặt cửa ngang, cửa trên, máy sấy",
+          "image": "./assets/regenerated_image_1786866798090.jpg",
+          "bentoSpan": "col-span-12 lg:col-span-4",
+          "badge": "Chuyên Sâu",
+          "bullets": [
+            "Vệ sinh tháo lồng giặt bằng máy áp lực",
+            "Sửa lỗi không vắt, không xả nước, kêu to",
+            "Thay chảng ba, nhún giảm xóc, dây curoa",
+            "Sửa mạch điều khiển báo lỗi LE, OE, E1, E2..."
+          ]
+        },
+        {
+          "id": "fridge",
+          "title": "SỬA TỦ LẠNH & TỦ ĐÔNG",
+          "subtitle": "Tủ Side by Side, Inverter, Tủ đông mini",
+          "image": "./assets/regenerated_image_1786866800134.jpg",
+          "bentoSpan": "col-span-12 lg:col-span-4",
+          "badge": "Linh Kiện Gốc",
+          "bullets": [
+            "Xử lý tủ không đông đá, không mát ngăn mát",
+            "Nạp gas tủ lạnh, sửa xì dàn nóng/dàn lạnh",
+            "Thay Block (Lốc) tủ lạnh chính hãng",
+            "Thay cảm biến âm, sò nóng, rơ le xả đá"
+          ]
+        },
+        {
+          "id": "stove",
+          "title": "SỬA BẾP TỪ & BẾP HỒNG NGOẠI",
+          "subtitle": "Bếp đôi, Bếp nhập khẩu Đức, Châu Âu",
+          "image": "./assets/regenerated_image_1786866801669.jpg",
+          "bentoSpan": "col-span-12 lg:col-span-4",
+          "badge": "Chuẩn Âu",
+          "bullets": [
+            "Sửa lỗi không nhận nồi, nhảy aptomat",
+            "Khắc phục báo lỗi E0, E1, E2, E3, E4, E5...",
+            "Thay mặt kính bếp từ chịu nhiệt",
+            "Thay bo công suất, IC nguồn cao cấp"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "title": "BÌNH NÓNG LẠNH",
+          "subtitle": "Súc rửa, Bảo dưỡng & Sửa chữa",
+          "image": "./assets/regenerated_image_1786866303781.jpg",
+          "bentoSpan": "col-span-12 lg:col-span-4",
+          "badge": "An Toàn Điện",
+          "bullets": [
+            "Sục rửa cặn bẩn bình nóng lạnh tận nhà",
+            "Thay thanh Magne chống ăn mòn",
+            "Lắp dây chống giật ELCB an toàn tuyệt đối",
+            "Sửa bình không nóng, nhảy rơ le, rò điện"
+          ]
+        },
+        {
+          "id": "other",
+          "title": "THIẾT BỊ GIA DỤNG KHÁC",
+          "subtitle": "Tivi, Lò vi sóng, Máy lọc nước...",
+          "image": "./assets/s2_service_other_3d_06.png",
+          "bentoSpan": "col-span-12 lg:col-span-12",
+          "badge": "Đa Dạng",
+          "bullets": [
+            "Sửa Tivi Android, OLED, QLED mất hình/tiếng",
+            "Sửa Lò vi sóng không nóng, đứt cầu chì",
+            "Thay lõi lọc nước, sửa máy lọc nước không chạy",
+            "Sửa Quạt điều hòa, Nồi cơm điện cao tần"
+          ]
+        }
+      ]
+    },
+    "slide3": {
+      "id": "pricing",
+      "slideNumber": "03",
+      "layoutType": "Adaptive Showcase",
+      "primaryTitle": "Bảng giá tham khảo dịch vụ sửa chữa",
+      "secondaryTitle": "(giá thực tế có thể thay đổi tùy thuộc vào công suất thiết bị và tình trạng hư hỏng. Thợ kiểm tra báo giá chuẩn trước khi làm)",
+      "tableColumns": [
+        "Hạng Mục Dịch Vụ",
+        "Nội Dung Thực Hiện / Thay Thế",
+        "Đơn Giá Dự Kiến (VNĐ)",
+        "Bảo Hành"
+      ],
+      "pricingRows": [
+        {
+          "category": "Bảo dưỡng Điều Hòa",
+          "scope": "Vệ sinh xịt rửa cục nóng, cục lạnh bằng máy áp lực",
+          "price": "200.000 - 250.000 / máy",
+          "warranty": "3 Tháng",
+          "badge": "Gói Tiêu Chuẩn"
+        },
+        {
+          "category": "Nạp Gas Điều Hòa",
+          "scope": "Nạp bổ sung gas R22 / R32 / R410A chuẩn áp suất",
+          "price": "Kiểm tra xong báo giá",
+          "warranty": "6 Tháng",
+          "badge": "Gas Chính Hãng"
+        },
+        {
+          "category": "Sửa Điều Hòa mất nguồn / chảy nước",
+          "scope": "Xử lý tắc máng nước, thay tụ quạt, sửa mạch nguồn",
+          "price": "250.000 - 450.000",
+          "warranty": "6 - 12 Tháng",
+          "badge": "Xử Lý Nhanh"
+        },
+        {
+          "category": "Vệ Sinh Lồng Giặt Máy Giặt",
+          "scope": "Tháo rời lồng giặt xịt rửa cặn bẩn, xà phòng thừa",
+          "price": "300.000 - 600.000",
+          "warranty": "Bảo đảm sạch 100%",
+          "badge": "Sạch Tuyệt Đối"
+        },
+        {
+          "category": "Sửa Máy Giặt báo lỗi / không vắt",
+          "scope": "Thay van xả, van cấp nước, sửa bo mạch điều khiển",
+          "price": "300.000 - 550.000",
+          "warranty": "6 - 12 Tháng",
+          "badge": "Linh Kiện Bền"
+        },
+        {
+          "category": "Sửa Tủ Lạnh không đông đá",
+          "scope": "Thay rơ le xả đá, sò lạnh, quạt gió tủ lạnh",
+          "price": "350.000 - 600.000",
+          "warranty": "6 - 12 Tháng",
+          "badge": "Kỹ Thuật Cao"
+        },
+        {
+          "category": "Sửa Bếp Từ không nóng / mất nguồn",
+          "scope": "Thay bo công suất, sò công suất IGBT chính hãng",
+          "price": "Kiểm tra xong báo giá",
+          "warranty": "6 - 12 Tháng",
+          "badge": "IC Cao Cấp"
+        },
+        {
+          "category": "Bảo dưỡng Bình Nóng Lạnh",
+          "scope": "Sục rửa bình, thay thanh Magne xả cặn vôi",
+          "price": "180.000 - 250.000",
+          "warranty": "6 Tháng",
+          "badge": "An Toàn Điện"
+        }
+      ]
+    },
+    "slide4": {
+      "id": "detailed-items",
+      "slideNumber": "04",
+      "layoutType": "Split Dashboard (Left 40% / Right 60%)",
+      "primaryTitle": "Hạng mục sửa chữa",
+      "secondaryTitle": "Các vấn đề hư hỏng chuyên sâu được tiếp nhận",
+      "sections": [
+        {
+          "id": "item-1",
+          "title": "Sửa điều hòa dân dụng & âm trần",
+          "icon": "Wind",
+          "items": [
+            "Sửa điều hòa không mát, kém lạnh, thiếu gas",
+            "Sửa điều hòa chảy nước, đóng tuyết, có mùi hôi",
+            "Sửa bo mạch, cảm biến, tụ, quạt dàn lạnh/dàn nóng",
+            "Kiểm tra dàn nóng ngoài trời, block, nguồn điện, aptomat",
+            "Vệ sinh bảo dưỡng điều hòa treo tường, âm trần, cassette"
+          ]
+        },
+        {
+          "id": "item-2",
+          "title": "Sửa máy giặt cửa ngang/cửa trên",
+          "icon": "Disc",
+          "items": [
+            "Sửa máy giặt không vắt, không xả, không cấp nước",
+            "Sửa máy giặt báo lỗi, kẹt cửa, liệt phím",
+            "Sửa máy giặt rung lắc, kêu to, lệch lồng",
+            "Kiểm tra bo mạch, bơm xả, van cấp, khóa cửa, motor",
+            "Tư vấn xử lý máy giặt inverter, máy giặt sấy, máy đời cũ"
+          ]
+        },
+        {
+          "id": "item-3",
+          "title": "Sửa tủ lạnh & hệ thống gas",
+          "icon": "Refrigerator",
+          "items": [
+            "Sửa tủ lạnh không lạnh, ngăn đá không đông",
+            "Xử lý tủ lạnh thiếu gas, rò gas, nghẹt dàn",
+            "Sửa block, quạt gió, cảm biến, timer, sò lạnh",
+            "Kiểm tra tủ kêu to, đóng tuyết, chảy nước",
+            "Sửa tủ lạnh gia đình, tủ lạnh inverter, tủ đông nhỏ"
+          ]
+        },
+        {
+          "id": "item-4",
+          "title": "Sửa bếp từ, bếp hồng ngoại",
+          "icon": "Flame",
+          "items": [
+            "Sửa bếp từ không nhận nồi, tự ngắt, báo lỗi",
+            "Sửa mất nguồn, chập cháy, nổ cầu chì",
+            "Kiểm tra bo công suất, IGBT, tụ, nguồn xung",
+            "Sửa phím cảm ứng, quạt tản nhiệt, cảm biến nhiệt",
+            "Tư vấn an toàn điện trước và sau sửa chữa"
+          ]
+        },
+        {
+          "id": "item-5",
+          "title": "Sửa đồ gia dụng khác tại nhà",
+          "icon": "Tv",
+          "items": [
+            "Sửa lò vi sóng không nóng, không quay, đánh lửa",
+            "Sửa bình nóng lạnh không nóng, rò điện, chảy nước",
+            "Sửa máy sấy, máy hút mùi, máy lọc không khí",
+            "Kiểm tra thiết bị gia đình mất nguồn, lỗi bo mạch",
+            "Tư vấn nên sửa hay thay mới để tiết kiệm chi phí"
+          ]
+        },
+        {
+          "id": "item-6",
+          "title": "Bảo dưỡng, nghiệm thu & bảo hành",
+          "icon": "ShieldAlert",
+          "items": [
+            "Kiểm tra tình trạng thiết bị và tư vấn báo giá",
+            "Báo lỗi rõ ràng, báo giá trước khi sửa",
+            "Khách đồng ý mới thay linh kiện hoặc sửa chữa",
+            "Chạy thử, nghiệm thu, hướng dẫn sử dụng",
+            "Thông báo bảo hành theo hạng mục và linh kiện thay thế"
+          ]
+        }
+      ]
+    },
+    "slide5": {
+      "id": "process-policy",
+      "slideNumber": "05",
+      "layoutType": "Split Dashboard (Left 60% / Right 40% - Zig-zag)",
+      "primaryTitle": "Quy trình làm việc & Chính sách bảo hành",
+      "secondaryTitle": "Minh bạch - Chuyên nghiệp - Uy tín",
+      "workflowSteps": [
+        {
+          "step": "Bước 1",
+          "title": "Tiếp nhận thông tin qua hotline/Zalo",
+          "desc": "Tư vấn sơ bộ, ghi nhận hiện tượng và điều phối kỹ thuật viên gần nhất.",
+          "icon": "PhoneIncoming"
+        },
+        {
+          "step": "Bước 2",
+          "title": "Kĩ thuật viên đến tận nhà kiểm tra",
+          "desc": "Đến sau 15-30 phút tại Gia Lâm và các quận nội thành Hà Nội, kiểm tra toàn diện miễn phí.",
+          "icon": "MapPinCheck"
+        },
+        {
+          "step": "Bước 3",
+          "title": "Chẩn đoán bệnh & báo giá minh bạch",
+          "desc": "Chỉ rõ nguyên nhân hỏng hóc, đưa ra phương án tối ưu và báo giá theo niêm yết.",
+          "icon": "ClipboardCheck"
+        },
+        {
+          "step": "Bước 4",
+          "title": "Tiến hành sửa chữa & thay linh kiện",
+          "desc": "Thực hiện nhanh gọn, đúng quy chuẩn kỹ thuật với linh kiện chính hãng 100%.",
+          "icon": "Wrench"
+        },
+        {
+          "step": "Bước 5",
+          "title": "Nghiệm thu, thanh toán và bảo hành",
+          "desc": "Chạy thử máy, bàn giao thiết bị, viết phiếu bảo hành từ 3-12 tháng đầy đủ.",
+          "icon": "FileCheck2"
+        }
+      ],
+      "policies": [
+        {
+          "title": "Quy định thời gian bảo hành",
+          "desc": "Thời gian bảo hành từ 3 - 12 tháng theo từng loại linh kiện được thay thế, sửa chữa thực tế.",
+          "icon": "Clock3"
+        },
+        {
+          "title": "Điều kiện được bảo hành",
+          "desc": "Áp dụng trong thời gian bảo hành ghi trên phiếu, lỗi do kỹ thuật hoặc linh kiện của cơ sở.",
+          "icon": "ShieldCheck"
+        },
+        {
+          "title": "Cam kết hỗ trợ trong vòng 24h",
+          "desc": "Xử lý phát sinh ngay trong ngày, tuyệt đối không trốn tránh trách nhiệm với khách hàng.",
+          "icon": "Zap"
+        }
+      ]
+    },
+    "slide6": {
+      "id": "gallery-coverage",
+      "slideNumber": "06",
+      "layoutType": "Adaptive Showcase (Gallery Row + Service Area Map)",
+      "primaryTitle": "Thư viện thực tế & Khu vực hoạt động",
+      "secondaryTitle": "Hình ảnh thực tế và Mạng lưới phục vụ toàn Hà Nội",
+      "gallery": [
+        {
+          "image": "./assets/s6_gallery_hightech_01.jpg",
+          "title": "Thi công nội thất cao cấp",
+          "desc": "Bảo dưỡng điều hòa trung tâm & âm trần biệt thự",
+          "ratio": "16:9",
+          "tag": "Căn Hộ & Biệt Thự"
+        },
+        {
+          "image": "./assets/s6_gallery_clean_02.jpg",
+          "title": "Hộp đồ nghề chuẩn quốc tế",
+          "desc": "Trang thiết bị đo kiểm và dụng cụ chuyên dụng",
+          "ratio": "4:5",
+          "tag": "Thiết Bị Đo Kiểm"
+        },
+        {
+          "image": "./assets/s6_gallery_focus_03.jpg",
+          "title": "Tỉ mỉ từng chi tiết",
+          "desc": "Vệ sinh máy bằng dung dịch kháng khuẩn và khăn vi sợi",
+          "ratio": "1:1",
+          "tag": "Quy Trình Sạch"
+        },
+        {
+          "image": "./assets/s6_gallery_fleet_04.jpg",
+          "title": "Đội ngũ cơ động 24/7",
+          "desc": "Có mặt tại mọi ngõ ngách Hà Nội chỉ sau 15-30 phút",
+          "ratio": "16:9",
+          "tag": "Phản Ứng Nhanh"
+        }
+      ],
+      "mapAsset": "./assets/s6_map_minimal_dark_05.svg",
+      "areas": {
+        "primary": [
+          { "name": "Gia Lâm", "sub": "Trâu Quỳ, Đặng Xá, Cổ Bi, Dương Xá, Đa Tốn..." },
+          { "name": "Long Biên", "sub": "Sài Đồng, Phúc Đồng, Ngọc Lâm, Ngọc Thụy, Bồ Đề..." }
+        ],
+        "districts": [
+          "Ba Đình",
+          "Thanh Xuân",
+          "Hoàng Mai",
+          "Nam Từ Liêm",
+          "Bắc Từ Liêm",
+          "Đống Đa",
+          "Cầu Giấy",
+          "Hai Bà Trưng",
+          "Tây Hồ",
+          "Hà Đông"
+        ]
+      }
+    }
+  }
+}
